@@ -1,5 +1,5 @@
 # Artificial Intelligence Credit Risk Management Rule Based Assessment
-#The program has been supported with the use of Gemini AI. The program has been written all
+#The program has been supported with the use of Gemini AI. The program has been written all by the student and has been put through AI for suggestions, disctionary and clean up
 
 
 #Dataset to use for automatic program comparison
